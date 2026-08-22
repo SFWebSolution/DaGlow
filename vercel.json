@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/admin.html", "destination": "/admin.html" },
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/((?!assets|logo.png|manifest.json|admin-manifest.json|sw.js).*)", "destination": "/index.html" }
+  ]
+}
